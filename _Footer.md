@@ -1,1 +1,0 @@
-![](https://www.matsim.org/files/logos/blue_thumb.png)
