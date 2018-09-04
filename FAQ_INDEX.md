@@ -1,5 +1,5 @@
 
-**[General guidelines for large scenarios](https://github.com/billyc/matsim-wiki-test/wiki/faq-305102862)**<br/>&nbsp;&nbsp; *asked by Gregory Macfarlane on 2018-07-27 14:33:53.375* *(0 answers)*
+**[General guidelines for large scenarios](https://github.com/billyc/matsim-wiki-test/wiki/faq-305102862)**<br/>&nbsp;&nbsp; *asked by Gregory Macfarlane on 2018-07-27 14:33:53.375*
 
 **[Crashing with Broken barrier exception](https://github.com/billyc/matsim-wiki-test/wiki/faq-305135621)**<br/>&nbsp;&nbsp; *asked by Ashraf Uz Zaman Patwary on 2018-07-26 13:23:23.107* *(1 answers)*
 
@@ -21,31 +21,31 @@
 
 **[[Network file] Select small area of map as network file](https://github.com/billyc/matsim-wiki-test/wiki/faq-300810241)**<br/>&nbsp;&nbsp; *asked by Nodeshee Roopchund on 2018-07-07 04:39:28.690* *(2 answers)*
 
-**[the amount about output](https://github.com/billyc/matsim-wiki-test/wiki/faq-299630593)**<br/>&nbsp;&nbsp; *asked by JIANSHU ZHU on 2018-07-04 04:52:35.170* *(0 answers)*
+**[the amount about output](https://github.com/billyc/matsim-wiki-test/wiki/faq-299630593)**<br/>&nbsp;&nbsp; *asked by JIANSHU ZHU on 2018-07-04 04:52:35.170*
 
-**[Pt leg mode behaves like a car](https://github.com/billyc/matsim-wiki-test/wiki/faq-299401226)**<br/>&nbsp;&nbsp; *asked by Ecaterina McCormick on 2018-07-03 11:37:33.398* *(0 answers)*
+**[Pt leg mode behaves like a car](https://github.com/billyc/matsim-wiki-test/wiki/faq-299401226)**<br/>&nbsp;&nbsp; *asked by Ecaterina McCormick on 2018-07-03 11:37:33.398*
 
 **[Different way of binding of TransitRouter by class directly](https://github.com/billyc/matsim-wiki-test/wiki/faq-299302913)**<br/>&nbsp;&nbsp; *asked by Enoch Lee on 2018-07-03 09:58:03.096* *(1 answers)*
 
-**[Network TravelTime update](https://github.com/billyc/matsim-wiki-test/wiki/faq-299204609)**<br/>&nbsp;&nbsp; *asked by Pradeep Burla on 2018-07-03 08:59:52.320* *(0 answers)*
+**[Network TravelTime update](https://github.com/billyc/matsim-wiki-test/wiki/faq-299204609)**<br/>&nbsp;&nbsp; *asked by Pradeep Burla on 2018-07-03 08:59:52.320*
 
-**[Best approach to assign facilities location](https://github.com/billyc/matsim-wiki-test/wiki/faq-298614785)**<br/>&nbsp;&nbsp; *asked by Rizki Nagari on 2018-07-02 22:08:00.359* *(0 answers)*
+**[Best approach to assign facilities location](https://github.com/billyc/matsim-wiki-test/wiki/faq-298614785)**<br/>&nbsp;&nbsp; *asked by Rizki Nagari on 2018-07-02 22:08:00.359*
 
 **[Unable to create injector for CombinedSignalsModule](https://github.com/billyc/matsim-wiki-test/wiki/faq-298450945)**<br/>&nbsp;&nbsp; *asked by Jimmy Joseph on 2018-07-02 13:44:19.492* *(2 answers)*
 
-**[multi-vehicle](https://github.com/billyc/matsim-wiki-test/wiki/faq-298090497)**<br/>&nbsp;&nbsp; *asked by JIANSHU ZHU on 2018-07-02 04:56:53.552* *(0 answers)*
+**[multi-vehicle](https://github.com/billyc/matsim-wiki-test/wiki/faq-298090497)**<br/>&nbsp;&nbsp; *asked by JIANSHU ZHU on 2018-07-02 04:56:53.552*
 
 **[PT simulation using JDEQSim](https://github.com/billyc/matsim-wiki-test/wiki/faq-297795588)**<br/>&nbsp;&nbsp; *asked by Pradeep Burla on 2018-06-30 11:09:02.405* *(1 answers)*
 
-**[PT vehicle creation](https://github.com/billyc/matsim-wiki-test/wiki/faq-297566221)**<br/>&nbsp;&nbsp; *asked by Ecaterina McCormick on 2018-06-29 14:17:27.886* *(0 answers)*
+**[PT vehicle creation](https://github.com/billyc/matsim-wiki-test/wiki/faq-297566221)**<br/>&nbsp;&nbsp; *asked by Ecaterina McCormick on 2018-06-29 14:17:27.886*
 
-**[Mixed Line endings in Plans file, on Windows](https://github.com/billyc/matsim-wiki-test/wiki/faq-297566213)**<br/>&nbsp;&nbsp; *asked by John O on 2018-06-29 09:40:14.488* *(0 answers)*
+**[Mixed Line endings in Plans file, on Windows](https://github.com/billyc/matsim-wiki-test/wiki/faq-297566213)**<br/>&nbsp;&nbsp; *asked by John O on 2018-06-29 09:40:14.488*
 
 **[the output file doesn't contain an event file](https://github.com/billyc/matsim-wiki-test/wiki/faq-296910849)**<br/>&nbsp;&nbsp; *asked by JIANSHU ZHU on 2018-06-28 08:01:54.150* *(2 answers)*
 
 **[Waiting time for pt from events file](https://github.com/billyc/matsim-wiki-test/wiki/faq-295665671)**<br/>&nbsp;&nbsp; *asked by Jishnu Narayan on 2018-06-27 10:14:05.006* *(3 answers)*
 
-**[MatsimNetworkReader vs scenario.getNetwork()](https://github.com/billyc/matsim-wiki-test/wiki/faq-295665665)**<br/>&nbsp;&nbsp; *asked by Davi Bicudo on 2018-06-27 07:04:07.382* *(0 answers)*
+**[MatsimNetworkReader vs scenario.getNetwork()](https://github.com/billyc/matsim-wiki-test/wiki/faq-295665665)**<br/>&nbsp;&nbsp; *asked by Davi Bicudo on 2018-06-27 07:04:07.382*
 
 **[How to insert basemap in Simunto Via](https://github.com/billyc/matsim-wiki-test/wiki/faq-295206913)**<br/>&nbsp;&nbsp; *asked by Rizki Nagari on 2018-06-26 07:48:16.531* *(1 answers)*
 
@@ -77,7 +77,7 @@
 
 **[Events not getting written at the end of last iteration](https://github.com/billyc/matsim-wiki-test/wiki/faq-279248897)**<br/>&nbsp;&nbsp; *asked by Jishnu Narayan on 2018-05-17 14:47:29.348* *(1 answers)*
 
-**[Network cleaning and coordinate system setup](https://github.com/billyc/matsim-wiki-test/wiki/faq-278986753)**<br/>&nbsp;&nbsp; *asked by Rizki Nagari on 2018-05-17 00:13:56.805* *(0 answers)*
+**[Network cleaning and coordinate system setup](https://github.com/billyc/matsim-wiki-test/wiki/faq-278986753)**<br/>&nbsp;&nbsp; *asked by Rizki Nagari on 2018-05-17 00:13:56.805*
 
 **[Error while running simulation in cluster using MobaXterm](https://github.com/billyc/matsim-wiki-test/wiki/faq-278429697)**<br/>&nbsp;&nbsp; *asked by Jishnu Narayan on 2018-05-15 13:58:35.458* *(3 answers)*
 
@@ -85,9 +85,9 @@
 
 **[matsim input data preparation](https://github.com/billyc/matsim-wiki-test/wiki/faq-276201483)**<br/>&nbsp;&nbsp; *asked by Rizki Nagari on 2018-05-07 16:03:46.376* *(1 answers)*
 
-**[Transit least cost path tree based on link travel time](https://github.com/billyc/matsim-wiki-test/wiki/faq-276201475)**<br/>&nbsp;&nbsp; *asked by Jishnu Narayan on 2018-05-07 15:45:10.271* *(0 answers)*
+**[Transit least cost path tree based on link travel time](https://github.com/billyc/matsim-wiki-test/wiki/faq-276201475)**<br/>&nbsp;&nbsp; *asked by Jishnu Narayan on 2018-05-07 15:45:10.271*
 
-**[Compute the total Vehicle Hour of Travel (VHT) from  e.g. [6am - 10am] for people going to '''work'](https://github.com/billyc/matsim-wiki-test/wiki/faq-275677186)**<br/>&nbsp;&nbsp; *asked by Alain Tcheukam on 2018-05-06 16:32:10.360* *(0 answers)*
+**[Compute the total Vehicle Hour of Travel (VHT) from  e.g. [6am - 10am] for people going to '''work'](https://github.com/billyc/matsim-wiki-test/wiki/faq-275677186)**<br/>&nbsp;&nbsp; *asked by Alain Tcheukam on 2018-05-06 16:32:10.360*
 
 **[Illegal state exception for taxi simulation](https://github.com/billyc/matsim-wiki-test/wiki/faq-275644417)**<br/>&nbsp;&nbsp; *asked by Jishnu Narayan on 2018-05-04 11:01:22.991* *(2 answers)*
 
@@ -95,17 +95,17 @@
 
 **[Reducing computation time for large scenarios by running in a cluster](https://github.com/billyc/matsim-wiki-test/wiki/faq-272793601)**<br/>&nbsp;&nbsp; *asked by Jishnu Narayan on 2018-04-26 13:01:52.876* *(6 answers)*
 
-**[About scoring in carsharing](https://github.com/billyc/matsim-wiki-test/wiki/faq-268697605)**<br/>&nbsp;&nbsp; *asked by wdg on 2018-04-20 07:32:30.797* *(0 answers)*
+**[About scoring in carsharing](https://github.com/billyc/matsim-wiki-test/wiki/faq-268697605)**<br/>&nbsp;&nbsp; *asked by wdg on 2018-04-20 07:32:30.797*
 
 **[Pause/Resume in MATSim Standalone 0.9.1 available?](https://github.com/billyc/matsim-wiki-test/wiki/faq-268271617)**<br/>&nbsp;&nbsp; *asked by Wolfgang Schieder on 2018-04-18 12:34:13.144* *(1 answers)*
 
-**[Loading map base in OTFVisualizer](https://github.com/billyc/matsim-wiki-test/wiki/faq-265650177)**<br/>&nbsp;&nbsp; *asked by Pradeep Burla on 2018-04-14 18:12:31.707* *(0 answers)*
+**[Loading map base in OTFVisualizer](https://github.com/billyc/matsim-wiki-test/wiki/faq-265650177)**<br/>&nbsp;&nbsp; *asked by Pradeep Burla on 2018-04-14 18:12:31.707*
 
-**[InstantiationError](https://github.com/billyc/matsim-wiki-test/wiki/faq-263127041)**<br/>&nbsp;&nbsp; *asked by Johan W. Joubert on 2018-04-11 12:11:13.459* *(0 answers)*
+**[InstantiationError](https://github.com/billyc/matsim-wiki-test/wiki/faq-263127041)**<br/>&nbsp;&nbsp; *asked by Johan W. Joubert on 2018-04-11 12:11:13.459*
 
 **[Running signals extension from command line](https://github.com/billyc/matsim-wiki-test/wiki/faq-262995969)**<br/>&nbsp;&nbsp; *asked by Fabio Ghielmetti on 2018-04-11 08:33:09.105* *(2 answers)*
 
-**[Scoring parameters for walk](https://github.com/billyc/matsim-wiki-test/wiki/faq-261128193)**<br/>&nbsp;&nbsp; *asked by Ramo on 2018-04-08 17:26:40.119* *(0 answers)*
+**[Scoring parameters for walk](https://github.com/billyc/matsim-wiki-test/wiki/faq-261128193)**<br/>&nbsp;&nbsp; *asked by Ramo on 2018-04-08 17:26:40.119*
 
 **[Subpopulation scoring within a public transit network](https://github.com/billyc/matsim-wiki-test/wiki/faq-259194881)**<br/>&nbsp;&nbsp; *asked by Yannis Hemrich on 2018-04-05 16:20:23.860* *(4 answers)*
 
@@ -113,7 +113,7 @@
 
 **[inconclusive ERROR matsim.core.mobsim.qsim.qnetsimengine.QNetsimEngine.registerAdditionalAgentOnLink](https://github.com/billyc/matsim-wiki-test/wiki/faq-253919251)**<br/>&nbsp;&nbsp; *asked by Gerald Richter on 2018-03-28 09:17:42.788* *(3 answers)*
 
-**[transEnergySim extension](https://github.com/billyc/matsim-wiki-test/wiki/faq-253919237)**<br/>&nbsp;&nbsp; *asked by Eric Yeap on 2018-03-28 07:37:28.719* *(0 answers)*
+**[transEnergySim extension](https://github.com/billyc/matsim-wiki-test/wiki/faq-253919237)**<br/>&nbsp;&nbsp; *asked by Eric Yeap on 2018-03-28 07:37:28.719*
 
 **[Can roadpricing extension run in multimodal network?](https://github.com/billyc/matsim-wiki-test/wiki/faq-253034501)**<br/>&nbsp;&nbsp; *asked by Jinkai Zhou on 2018-03-27 18:06:37.730* *(2 answers)*
 
@@ -121,7 +121,7 @@
 
 **[setFreeSpeedBasedOnSchedule error](https://github.com/billyc/matsim-wiki-test/wiki/faq-251101185)**<br/>&nbsp;&nbsp; *asked by Pradeep Burla on 2018-03-26 11:55:41.888* *(1 answers)*
 
-**[Bus schedules in mess](https://github.com/billyc/matsim-wiki-test/wiki/faq-243236887)**<br/>&nbsp;&nbsp; *asked by Yueshuai He on 2018-03-22 19:59:56.596* *(0 answers)*
+**[Bus schedules in mess](https://github.com/billyc/matsim-wiki-test/wiki/faq-243236887)**<br/>&nbsp;&nbsp; *asked by Yueshuai He on 2018-03-22 19:59:56.596*
 
 **[About the error running accessibilityexample](https://github.com/billyc/matsim-wiki-test/wiki/faq-240058374)**<br/>&nbsp;&nbsp; *asked by cui yi on 2018-03-21 10:12:55.996* *(1 answers)*
 
@@ -131,11 +131,11 @@
 
 **[Errors in running oneway carsharing](https://github.com/billyc/matsim-wiki-test/wiki/faq-235536385)**<br/>&nbsp;&nbsp; *asked by wdg on 2018-03-19 13:51:46.439* *(1 answers)*
 
-**[Substituting only transit_walk of pt trip](https://github.com/billyc/matsim-wiki-test/wiki/faq-223805441)**<br/>&nbsp;&nbsp; *asked by harisbal on 2018-03-14 15:25:07.618* *(0 answers)*
+**[Substituting only transit_walk of pt trip](https://github.com/billyc/matsim-wiki-test/wiki/faq-223805441)**<br/>&nbsp;&nbsp; *asked by harisbal on 2018-03-14 15:25:07.618*
 
-**[About the Setting of "planCalcScore" and the Simulation result](https://github.com/billyc/matsim-wiki-test/wiki/faq-218923009)**<br/>&nbsp;&nbsp; *asked by cui yi on 2018-03-11 16:27:05.990* *(0 answers)*
+**[About the Setting of "planCalcScore" and the Simulation result](https://github.com/billyc/matsim-wiki-test/wiki/faq-218923009)**<br/>&nbsp;&nbsp; *asked by cui yi on 2018-03-11 16:27:05.990*
 
-**[Error/Exit code: 1](https://github.com/billyc/matsim-wiki-test/wiki/faq-216629249)**<br/>&nbsp;&nbsp; *asked by 647 on 2018-03-10 07:30:46.680* *(0 answers)*
+**[Error/Exit code: 1](https://github.com/billyc/matsim-wiki-test/wiki/faq-216629249)**<br/>&nbsp;&nbsp; *asked by 647 on 2018-03-10 07:30:46.680*
 
 **[Unmaterialized config group in standalone version](https://github.com/billyc/matsim-wiki-test/wiki/faq-205258761)**<br/>&nbsp;&nbsp; *asked by Enoch Lee on 2018-03-07 14:13:11.812* *(1 answers)*
 
@@ -145,7 +145,7 @@
 
 **[Multiple network reads depending on population size](https://github.com/billyc/matsim-wiki-test/wiki/faq-191594515)**<br/>&nbsp;&nbsp; *asked by Gregory Macfarlane on 2018-02-28 21:30:25.029* *(1 answers)*
 
-**[Bet Awards 2018 Live](https://github.com/billyc/matsim-wiki-test/wiki/faq-191430701)**<br/>&nbsp;&nbsp; *asked by gias khan on 2018-02-28 21:29:25.478* *(0 answers)*
+**[Bet Awards 2018 Live](https://github.com/billyc/matsim-wiki-test/wiki/faq-191430701)**<br/>&nbsp;&nbsp; *asked by gias khan on 2018-02-28 21:29:25.478*
 
 **[runtime and memory usage](https://github.com/billyc/matsim-wiki-test/wiki/faq-191627275)**<br/>&nbsp;&nbsp; *asked by Stephan Lehmler on 2018-02-28 11:30:24.542* *(1 answers)*
 
@@ -153,13 +153,13 @@
 
 **[Dynamic demand request generation in Matsim](https://github.com/billyc/matsim-wiki-test/wiki/faq-191168513)**<br/>&nbsp;&nbsp; *asked by usha amrutha n on 2018-02-28 01:38:25.574* *(3 answers)*
 
-**[Identical plans](https://github.com/billyc/matsim-wiki-test/wiki/faq-189136906)**<br/>&nbsp;&nbsp; *asked by Stephan Lehmler on 2018-02-27 12:18:37.865* *(0 answers)*
+**[Identical plans](https://github.com/billyc/matsim-wiki-test/wiki/faq-189136906)**<br/>&nbsp;&nbsp; *asked by Stephan Lehmler on 2018-02-27 12:18:37.865*
 
 **[Crucial differences in 'output plans' and 'experienced plans' of the last iteration](https://github.com/billyc/matsim-wiki-test/wiki/faq-189235210)**<br/>&nbsp;&nbsp; *asked by Wolfgang Schieder on 2018-02-27 09:44:56.056* *(2 answers)*
 
 **[pt2matsim extension](https://github.com/billyc/matsim-wiki-test/wiki/faq-189104133)**<br/>&nbsp;&nbsp; *asked by Jinkai Zhou on 2018-02-26 22:24:44.277* *(2 answers)*
 
-**[About  the  accessibility example](https://github.com/billyc/matsim-wiki-test/wiki/faq-184188996)**<br/>&nbsp;&nbsp; *asked by cui yi on 2018-02-24 03:07:25.453* *(0 answers)*
+**[About  the  accessibility example](https://github.com/billyc/matsim-wiki-test/wiki/faq-184188996)**<br/>&nbsp;&nbsp; *asked by cui yi on 2018-02-24 03:07:25.453*
 
 **[Fixed Time Work Activity](https://github.com/billyc/matsim-wiki-test/wiki/faq-184287320)**<br/>&nbsp;&nbsp; *asked by Mohammad Saleem on 2018-02-23 16:18:32.471* *(1 answers)*
 
@@ -181,11 +181,11 @@
 
 **[Is 'maximumVelocity' ignored in 'equil-mixedTraffic' example?](https://github.com/billyc/matsim-wiki-test/wiki/faq-170688515)**<br/>&nbsp;&nbsp; *asked by Wolfgang Schieder on 2018-02-07 10:50:11.546* *(2 answers)*
 
-**[Carsharing freefloating and stations](https://github.com/billyc/matsim-wiki-test/wiki/faq-167444507)**<br/>&nbsp;&nbsp; *asked by Erdenebat on 2018-02-05 09:02:54.146* *(0 answers)*
+**[Carsharing freefloating and stations](https://github.com/billyc/matsim-wiki-test/wiki/faq-167444507)**<br/>&nbsp;&nbsp; *asked by Erdenebat on 2018-02-05 09:02:54.146*
 
 **[JDEQSim vs Qsim](https://github.com/billyc/matsim-wiki-test/wiki/faq-166395927)**<br/>&nbsp;&nbsp; *asked by Pradeep Burla on 2018-02-04 21:21:58.113* *(2 answers)*
 
-**[OTFVis user guide](https://github.com/billyc/matsim-wiki-test/wiki/faq-166461462)**<br/>&nbsp;&nbsp; *asked by youssef on 2018-02-03 15:27:41.024* *(0 answers)*
+**[OTFVis user guide](https://github.com/billyc/matsim-wiki-test/wiki/faq-166461462)**<br/>&nbsp;&nbsp; *asked by youssef on 2018-02-03 15:27:41.024*
 
 **[Capability of MatSIM to simulate multi-modal behaviour](https://github.com/billyc/matsim-wiki-test/wiki/faq-166395906)**<br/>&nbsp;&nbsp; *asked by soumen chak on 2018-02-03 14:55:40.925* *(2 answers)*
 
@@ -231,11 +231,11 @@
 
 **[What is the unit of emission events?](https://github.com/billyc/matsim-wiki-test/wiki/faq-146243585)**<br/>&nbsp;&nbsp; *asked by Enoch Lee on 2018-01-09 17:08:22.118* *(1 answers)*
 
-**[evacuation-tutorial error in matsim-0.9.0](https://github.com/billyc/matsim-wiki-test/wiki/faq-145883137)**<br/>&nbsp;&nbsp; *asked by leslie c. on 2018-01-09 12:47:23.503* *(0 answers)*
+**[evacuation-tutorial error in matsim-0.9.0](https://github.com/billyc/matsim-wiki-test/wiki/faq-145883137)**<br/>&nbsp;&nbsp; *asked by leslie c. on 2018-01-09 12:47:23.503*
 
 **[About Coordinate Transformation](https://github.com/billyc/matsim-wiki-test/wiki/faq-138805251)**<br/>&nbsp;&nbsp; *asked by Daoge Wang on 2017-12-28 07:15:07.613* *(1 answers)*
 
-**[In regard to the accessibility module example](https://github.com/billyc/matsim-wiki-test/wiki/faq-133890050)**<br/>&nbsp;&nbsp; *asked by Lichen Luo on 2017-12-15 10:12:36.044* *(0 answers)*
+**[In regard to the accessibility module example](https://github.com/billyc/matsim-wiki-test/wiki/faq-133890050)**<br/>&nbsp;&nbsp; *asked by Lichen Luo on 2017-12-15 10:12:36.044*
 
 **[simulating more than one day - output inconsistency?](https://github.com/billyc/matsim-wiki-test/wiki/faq-133365761)**<br/>&nbsp;&nbsp; *asked by Gerald Richter on 2017-12-14 11:00:24.212* *(1 answers)*
 
@@ -253,9 +253,9 @@
 
 **[Car availability ignored](https://github.com/billyc/matsim-wiki-test/wiki/faq-127336449)**<br/>&nbsp;&nbsp; *asked by harisbal on 2017-11-30 15:47:51.435* *(2 answers)*
 
-**[About the Emissions by SenozonVia](https://github.com/billyc/matsim-wiki-test/wiki/faq-126976006)**<br/>&nbsp;&nbsp; *asked by cui yi on 2017-11-30 07:09:07.928* *(0 answers)*
+**[About the Emissions by SenozonVia](https://github.com/billyc/matsim-wiki-test/wiki/faq-126976006)**<br/>&nbsp;&nbsp; *asked by cui yi on 2017-11-30 07:09:07.928*
 
-**[About the Emissions by SenozonVia](https://github.com/billyc/matsim-wiki-test/wiki/faq-126976002)**<br/>&nbsp;&nbsp; *asked by cui yi on 2017-11-30 07:08:48.498* *(0 answers)*
+**[About the Emissions by SenozonVia](https://github.com/billyc/matsim-wiki-test/wiki/faq-126976002)**<br/>&nbsp;&nbsp; *asked by cui yi on 2017-11-30 07:08:48.498*
 
 **[About the Emissions by SenozonVia](https://github.com/billyc/matsim-wiki-test/wiki/faq-126877708)**<br/>&nbsp;&nbsp; *asked by cui yi on 2017-11-30 07:08:24.515* *(2 answers)*
 
@@ -273,7 +273,7 @@
 
 **[ConcurrentModificationException in events handling?](https://github.com/billyc/matsim-wiki-test/wiki/faq-123961374)**<br/>&nbsp;&nbsp; *asked by Kai Nagel on 2017-11-20 12:20:47.294* *(1 answers)*
 
-**[Does anybody know where (for confluence questions) the "convert to comment" or "convert to answer" button has gone?](https://github.com/billyc/matsim-wiki-test/wiki/faq-122486785)**<br/>&nbsp;&nbsp; *asked by Kai Nagel on 2017-11-15 11:39:01.733* *(0 answers)*
+**[Does anybody know where (for confluence questions) the "convert to comment" or "convert to answer" button has gone?](https://github.com/billyc/matsim-wiki-test/wiki/faq-122486785)**<br/>&nbsp;&nbsp; *asked by Kai Nagel on 2017-11-15 11:39:01.733*
 
 **[How to get travel time/route for taxi mode in output?](https://github.com/billyc/matsim-wiki-test/wiki/faq-121634823)**<br/>&nbsp;&nbsp; *asked by Lichen Luo on 2017-11-13 15:42:56.035* *(1 answers)*
 
@@ -283,11 +283,11 @@
 
 **[teleportation](https://github.com/billyc/matsim-wiki-test/wiki/faq-120651781)**<br/>&nbsp;&nbsp; *asked by Jinkai Zhou on 2017-11-09 18:57:28.948* *(1 answers)*
 
-**[When to use AgentSource?](https://github.com/billyc/matsim-wiki-test/wiki/faq-118390785)**<br/>&nbsp;&nbsp; *asked by Kai Nagel on 2017-10-30 07:10:34.683* *(0 answers)*
+**[When to use AgentSource?](https://github.com/billyc/matsim-wiki-test/wiki/faq-118390785)**<br/>&nbsp;&nbsp; *asked by Kai Nagel on 2017-10-30 07:10:34.683*
 
-**[networkRoute problem](https://github.com/billyc/matsim-wiki-test/wiki/faq-118259713)**<br/>&nbsp;&nbsp; *asked by Lichen Luo on 2017-10-30 01:10:53.658* *(0 answers)*
+**[networkRoute problem](https://github.com/billyc/matsim-wiki-test/wiki/faq-118259713)**<br/>&nbsp;&nbsp; *asked by Lichen Luo on 2017-10-30 01:10:53.658*
 
-**[how to get route and travel time for taxi mode?](https://github.com/billyc/matsim-wiki-test/wiki/faq-118030352)**<br/>&nbsp;&nbsp; *asked by Lichen Luo on 2017-10-26 12:53:32.494* *(0 answers)*
+**[how to get route and travel time for taxi mode?](https://github.com/billyc/matsim-wiki-test/wiki/faq-118030352)**<br/>&nbsp;&nbsp; *asked by Lichen Luo on 2017-10-26 12:53:32.494*
 
 **[Subpopulation strategy weights.](https://github.com/billyc/matsim-wiki-test/wiki/faq-117473281)**<br/>&nbsp;&nbsp; *asked by harisbal on 2017-10-25 15:40:06.364* *(2 answers)*
 
@@ -297,11 +297,11 @@
 
 **[configShared.xml not found](https://github.com/billyc/matsim-wiki-test/wiki/faq-115965978)**<br/>&nbsp;&nbsp; *asked by Biyu Wang on 2017-10-20 03:55:34.493* *(1 answers)*
 
-**[Link statistics output interval](https://github.com/billyc/matsim-wiki-test/wiki/faq-116097026)**<br/>&nbsp;&nbsp; *asked by harisbal on 2017-10-18 16:35:02.133* *(0 answers)*
+**[Link statistics output interval](https://github.com/billyc/matsim-wiki-test/wiki/faq-116097026)**<br/>&nbsp;&nbsp; *asked by harisbal on 2017-10-18 16:35:02.133*
 
 **[Overriding the binding to the pt router](https://github.com/billyc/matsim-wiki-test/wiki/faq-115965953)**<br/>&nbsp;&nbsp; *asked by Jishnu Narayan on 2017-10-18 10:38:10.336* *(2 answers)*
 
-**[otfvis/network problem after modifying the input data in av contrib example.](https://github.com/billyc/matsim-wiki-test/wiki/faq-115572739)**<br/>&nbsp;&nbsp; *asked by Lichen Luo on 2017-10-18 03:10:56.780* *(0 answers)*
+**[otfvis/network problem after modifying the input data in av contrib example.](https://github.com/billyc/matsim-wiki-test/wiki/faq-115572739)**<br/>&nbsp;&nbsp; *asked by Lichen Luo on 2017-10-18 03:10:56.780*
 
 **[Is MATSim microscopic or mesoscopic? and why?](https://github.com/billyc/matsim-wiki-test/wiki/faq-114524171)**<br/>&nbsp;&nbsp; *asked by F.USA on 2017-10-17 19:14:38.301* *(1 answers)*
 
@@ -315,23 +315,23 @@
 
 **[Traffic counts for less than 1hour intervals](https://github.com/billyc/matsim-wiki-test/wiki/faq-112016912)**<br/>&nbsp;&nbsp; *asked by harisbal on 2017-09-16 15:55:10.152* *(2 answers)*
 
-**[How to make stuck vehicles turn back on the reverse link](https://github.com/billyc/matsim-wiki-test/wiki/faq-111997126)**<br/>&nbsp;&nbsp; *asked by L Marquez on 2017-09-14 07:57:44.720* *(0 answers)*
+**[How to make stuck vehicles turn back on the reverse link](https://github.com/billyc/matsim-wiki-test/wiki/faq-111997126)**<br/>&nbsp;&nbsp; *asked by L Marquez on 2017-09-14 07:57:44.720*
 
 **[Simulation executed correctly, but very few agents arrive within reasonable time?](https://github.com/billyc/matsim-wiki-test/wiki/faq-111991329)**<br/>&nbsp;&nbsp; *asked by Abdullah Binthunaiya on 2017-09-13 15:11:39.271* *(4 answers)*
 
-**[test3](https://github.com/billyc/matsim-wiki-test/wiki/faq-111988986)**<br/>&nbsp;&nbsp; *asked by Kai Nagel on 2017-09-13 08:28:00.860* *(0 answers)*
+**[test3](https://github.com/billyc/matsim-wiki-test/wiki/faq-111988986)**<br/>&nbsp;&nbsp; *asked by Kai Nagel on 2017-09-13 08:28:00.860*
 
-**[test2](https://github.com/billyc/matsim-wiki-test/wiki/faq-111988076)**<br/>&nbsp;&nbsp; *asked by Kai Nagel on 2017-09-13 05:51:54.682* *(0 answers)*
+**[test2](https://github.com/billyc/matsim-wiki-test/wiki/faq-111988076)**<br/>&nbsp;&nbsp; *asked by Kai Nagel on 2017-09-13 05:51:54.682*
 
-**[test](https://github.com/billyc/matsim-wiki-test/wiki/faq-111985014)**<br/>&nbsp;&nbsp; *asked by Kai Nagel on 2017-09-12 20:54:06.576* *(0 answers)*
+**[test](https://github.com/billyc/matsim-wiki-test/wiki/faq-111985014)**<br/>&nbsp;&nbsp; *asked by Kai Nagel on 2017-09-12 20:54:06.576*
 
-**[Converting Executed Routes (selected plans) to Shapefiles](https://github.com/billyc/matsim-wiki-test/wiki/faq-111848753)**<br/>&nbsp;&nbsp; *asked by Abdullah Binthunaiya on 2017-09-09 08:34:47.389* *(0 answers)*
+**[Converting Executed Routes (selected plans) to Shapefiles](https://github.com/billyc/matsim-wiki-test/wiki/faq-111848753)**<br/>&nbsp;&nbsp; *asked by Abdullah Binthunaiya on 2017-09-09 08:34:47.389*
 
-**[How to modify calibrations for being close to the reality?](https://github.com/billyc/matsim-wiki-test/wiki/faq-111839341)**<br/>&nbsp;&nbsp; *asked by Daoge Wang on 2017-09-08 05:13:34.140* *(0 answers)*
+**[How to modify calibrations for being close to the reality?](https://github.com/billyc/matsim-wiki-test/wiki/faq-111839341)**<br/>&nbsp;&nbsp; *asked by Daoge Wang on 2017-09-08 05:13:34.140*
 
 **[change link freespeed in the network file](https://github.com/billyc/matsim-wiki-test/wiki/faq-111778802)**<br/>&nbsp;&nbsp; *asked by Jinkai Zhou on 2017-09-06 18:33:06.721* *(3 answers)*
 
-**[Simulation did not run properly. Error/exit code 1](https://github.com/billyc/matsim-wiki-test/wiki/faq-111777525)**<br/>&nbsp;&nbsp; *asked by Katherine York on 2017-09-06 14:57:42.795* *(0 answers)*
+**[Simulation did not run properly. Error/exit code 1](https://github.com/billyc/matsim-wiki-test/wiki/faq-111777525)**<br/>&nbsp;&nbsp; *asked by Katherine York on 2017-09-06 14:57:42.795*
 
 **[viewing simulation result on via](https://github.com/billyc/matsim-wiki-test/wiki/faq-111747180)**<br/>&nbsp;&nbsp; *asked by Alemu Tadesse on 2017-09-05 22:56:29.119* *(2 answers)*
 
@@ -341,7 +341,7 @@
 
 **[Passengers for regular car modes](https://github.com/billyc/matsim-wiki-test/wiki/faq-111579537)**<br/>&nbsp;&nbsp; *asked by Ecaterina McCormick on 2017-08-29 10:21:49.488* *(1 answers)*
 
-**[Post Simulation Analysis of the shortest path between multiple Origin-Destination points](https://github.com/billyc/matsim-wiki-test/wiki/faq-111547449)**<br/>&nbsp;&nbsp; *asked by Abdullah Binthunaiya on 2017-08-25 13:47:55.470* *(0 answers)*
+**[Post Simulation Analysis of the shortest path between multiple Origin-Destination points](https://github.com/billyc/matsim-wiki-test/wiki/faq-111547449)**<br/>&nbsp;&nbsp; *asked by Abdullah Binthunaiya on 2017-08-25 13:47:55.470*
 
 **[Error launching otfvis](https://github.com/billyc/matsim-wiki-test/wiki/faq-111545763)**<br/>&nbsp;&nbsp; *asked by Katherine York on 2017-08-25 08:53:47.865* *(1 answers)*
 
@@ -359,7 +359,7 @@
 
 **[Error "could not find or load main class" when trying to run MatSim from the terminal](https://github.com/billyc/matsim-wiki-test/wiki/faq-111440853)**<br/>&nbsp;&nbsp; *asked by Katherine York on 2017-08-21 13:14:26.926* *(1 answers)*
 
-**[Using Extensions "manually"](https://github.com/billyc/matsim-wiki-test/wiki/faq-111421959)**<br/>&nbsp;&nbsp; *asked by F.USA on 2017-08-19 05:52:18.245* *(0 answers)*
+**[Using Extensions "manually"](https://github.com/billyc/matsim-wiki-test/wiki/faq-111421959)**<br/>&nbsp;&nbsp; *asked by F.USA on 2017-08-19 05:52:18.245*
 
 **[log4j setLevel access](https://github.com/billyc/matsim-wiki-test/wiki/faq-111411605)**<br/>&nbsp;&nbsp; *asked by Robert Fitzgerald on 2017-08-18 00:13:51.250* *(1 answers)*
 
@@ -379,7 +379,7 @@
 
 **[Total number of bus passengers?](https://github.com/billyc/matsim-wiki-test/wiki/faq-110906228)**<br/>&nbsp;&nbsp; *asked by seham hemdan on 2017-07-27 06:27:24.618* *(1 answers)*
 
-**[Starting with network transit](https://github.com/billyc/matsim-wiki-test/wiki/faq-110904184)**<br/>&nbsp;&nbsp; *asked by Gregory Macfarlane on 2017-07-27 00:36:03.943* *(0 answers)*
+**[Starting with network transit](https://github.com/billyc/matsim-wiki-test/wiki/faq-110904184)**<br/>&nbsp;&nbsp; *asked by Gregory Macfarlane on 2017-07-27 00:36:03.943*
 
 **[Is there potential of enhancing mode choice in MATSim?](https://github.com/billyc/matsim-wiki-test/wiki/faq-110686972)**<br/>&nbsp;&nbsp; *asked by mengying fu on 2017-07-17 12:30:00.841* *(1 answers)*
 
@@ -437,7 +437,7 @@
 
 **[routing fastest travel time](https://github.com/billyc/matsim-wiki-test/wiki/faq-109877746)**<br/>&nbsp;&nbsp; *asked by oussama smiai on 2017-06-09 17:49:43.441* *(3 answers)*
 
-**[Why is a null Vehicle passed to LeastCostPathCalculator?](https://github.com/billyc/matsim-wiki-test/wiki/faq-109877626)**<br/>&nbsp;&nbsp; *asked by oussama smiai on 2017-06-09 17:42:24.750* *(0 answers)*
+**[Why is a null Vehicle passed to LeastCostPathCalculator?](https://github.com/billyc/matsim-wiki-test/wiki/faq-109877626)**<br/>&nbsp;&nbsp; *asked by oussama smiai on 2017-06-09 17:42:24.750*
 
 **[Implementation of PT Router](https://github.com/billyc/matsim-wiki-test/wiki/faq-109875602)**<br/>&nbsp;&nbsp; *asked by Jishnu Narayan on 2017-06-09 12:03:27.475* *(1 answers)*
 
@@ -449,9 +449,9 @@
 
 **[Relationship between travel disutility, routing and scoring](https://github.com/billyc/matsim-wiki-test/wiki/faq-109688868)**<br/>&nbsp;&nbsp; *asked by Renan Grace on 2017-05-29 05:14:36.652* *(1 answers)*
 
-**[First and last activity types are the same, but MATSim does not comply](https://github.com/billyc/matsim-wiki-test/wiki/faq-109667379)**<br/>&nbsp;&nbsp; *asked by Florian Zenoni on 2017-05-26 14:37:44.600* *(0 answers)*
+**[First and last activity types are the same, but MATSim does not comply](https://github.com/billyc/matsim-wiki-test/wiki/faq-109667379)**<br/>&nbsp;&nbsp; *asked by Florian Zenoni on 2017-05-26 14:37:44.600*
 
-**[Errors in Building Protobuf Module.](https://github.com/billyc/matsim-wiki-test/wiki/faq-109665835)**<br/>&nbsp;&nbsp; *asked by Mukesh Sahu on 2017-05-26 10:32:52.630* *(0 answers)*
+**[Errors in Building Protobuf Module.](https://github.com/billyc/matsim-wiki-test/wiki/faq-109665835)**<br/>&nbsp;&nbsp; *asked by Mukesh Sahu on 2017-05-26 10:32:52.630*
 
 **[Effect of 0 pce on travel times of other vehicles (and link capacities) ](https://github.com/billyc/matsim-wiki-test/wiki/faq-109567905)**<br/>&nbsp;&nbsp; *asked by Sashi Gurram on 2017-05-21 22:07:03.287* *(1 answers)*
 
@@ -471,9 +471,9 @@
 
 **[Use of Lanes in MATSim](https://github.com/billyc/matsim-wiki-test/wiki/faq-109352342)**<br/>&nbsp;&nbsp; *asked by Jacqueline Aspäck on 2017-05-11 14:23:15.991* *(2 answers)*
 
-**[Creating nodes from shape file](https://github.com/billyc/matsim-wiki-test/wiki/faq-109319384)**<br/>&nbsp;&nbsp; *asked by Sergej Davydov on 2017-05-10 14:20:33.023* *(0 answers)*
+**[Creating nodes from shape file](https://github.com/billyc/matsim-wiki-test/wiki/faq-109319384)**<br/>&nbsp;&nbsp; *asked by Sergej Davydov on 2017-05-10 14:20:33.023*
 
-**[ ERROR QSim:317 got exception while cleaning up](https://github.com/billyc/matsim-wiki-test/wiki/faq-109286847)**<br/>&nbsp;&nbsp; *asked by makinde on 2017-05-09 14:05:24.562* *(0 answers)*
+**[ ERROR QSim:317 got exception while cleaning up](https://github.com/billyc/matsim-wiki-test/wiki/faq-109286847)**<br/>&nbsp;&nbsp; *asked by makinde on 2017-05-09 14:05:24.562*
 
 **[Are there any concrete plans to extend the public transport router in MATSim?](https://github.com/billyc/matsim-wiki-test/wiki/faq-109249178)**<br/>&nbsp;&nbsp; *asked by Johannes Lieberherr on 2017-05-06 18:06:57.661* *(3 answers)*
 
@@ -581,7 +581,7 @@
 
 **[Population generation - theory and adjusting](https://github.com/billyc/matsim-wiki-test/wiki/faq-108204966)**<br/>&nbsp;&nbsp; *asked by Karsten Hager on 2017-03-02 15:19:22.067* *(1 answers)*
 
-**[How to run .java example scripts?](https://github.com/billyc/matsim-wiki-test/wiki/faq-108171095)**<br/>&nbsp;&nbsp; *asked by Florian Zenoni on 2017-03-01 12:39:12.504* *(0 answers)*
+**[How to run .java example scripts?](https://github.com/billyc/matsim-wiki-test/wiki/faq-108171095)**<br/>&nbsp;&nbsp; *asked by Florian Zenoni on 2017-03-01 12:39:12.504*
 
 **[How to get rid of "The first and the last activity do not have the same type" error?](https://github.com/billyc/matsim-wiki-test/wiki/faq-108142355)**<br/>&nbsp;&nbsp; *asked by Celeste Manu on 2017-03-01 00:20:16.775* *(2 answers)*
 
@@ -591,7 +591,7 @@
 
 **[How to run the parking extension?](https://github.com/billyc/matsim-wiki-test/wiki/faq-108073357)**<br/>&nbsp;&nbsp; *asked by Florian Zenoni on 2017-02-24 15:13:22.065* *(1 answers)*
 
-**[Submodel Generator](https://github.com/billyc/matsim-wiki-test/wiki/faq-108040078)**<br/>&nbsp;&nbsp; *asked by Jacqueline Aspäck on 2017-02-22 12:45:28.699* *(0 answers)*
+**[Submodel Generator](https://github.com/billyc/matsim-wiki-test/wiki/faq-108040078)**<br/>&nbsp;&nbsp; *asked by Jacqueline Aspäck on 2017-02-22 12:45:28.699*
 
 **[Model a fleet of electronic taxisbus vehicles?](https://github.com/billyc/matsim-wiki-test/wiki/faq-108010238)**<br/>&nbsp;&nbsp; *asked by Marco Bohmbach on 2017-02-21 22:11:10.100* *(2 answers)*
 
@@ -787,7 +787,7 @@
 
 **[Guice throwing "Unable to create injector" exception when running Pt scenario](https://github.com/billyc/matsim-wiki-test/wiki/faq-75268105)**<br/>&nbsp;&nbsp; *asked by Ramon Iglesias on 2016-07-27 22:34:47.784* *(1 answers)*
 
-**[Difference of MATSim and SimMobility (by MIT)](https://github.com/billyc/matsim-wiki-test/wiki/faq-75268098)**<br/>&nbsp;&nbsp; *asked by Chee Czi on 2016-07-27 08:21:35.645* *(0 answers)*
+**[Difference of MATSim and SimMobility (by MIT)](https://github.com/billyc/matsim-wiki-test/wiki/faq-75268098)**<br/>&nbsp;&nbsp; *asked by Chee Czi on 2016-07-27 08:21:35.645*
 
 **[Creating the Network XML from an ArcGIS format (Network Dataset)](https://github.com/billyc/matsim-wiki-test/wiki/faq-74743815)**<br/>&nbsp;&nbsp; *asked by Abdullah Binthunaiya on 2016-07-23 10:32:22.693* *(2 answers)*
 
@@ -829,7 +829,7 @@
 
 **[TripRouter seems to grossly overestimate travel time](https://github.com/billyc/matsim-wiki-test/wiki/faq-66158603)**<br/>&nbsp;&nbsp; *asked by Andrew A Campbell on 2016-06-09 17:33:37.942* *(2 answers)*
 
-**[How to implement park and ride trips?](https://github.com/billyc/matsim-wiki-test/wiki/faq-62947356)**<br/>&nbsp;&nbsp; *asked by Imran Sharif us Salam on 2016-05-24 15:30:30.784* *(0 answers)*
+**[How to implement park and ride trips?](https://github.com/billyc/matsim-wiki-test/wiki/faq-62947356)**<br/>&nbsp;&nbsp; *asked by Imran Sharif us Salam on 2016-05-24 15:30:30.784*
 
 **[Emissions module compatibility with MATSim 0.6.0](https://github.com/billyc/matsim-wiki-test/wiki/faq-61636619)**<br/>&nbsp;&nbsp; *asked by Valentin Melnikov on 2016-05-15 10:20:38.343* *(1 answers)*
 
