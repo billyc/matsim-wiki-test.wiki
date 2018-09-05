@@ -3,8 +3,6 @@
 
 ---
 
-**[Error: package org.matsim.contrib.protobuf.events does not exist](https://github.com/billyc/matsim-wiki-test/wiki/faq-316538881)**<br/>&nbsp;&nbsp; *asked by Igor Fleishman on 2018-09-01 08:53:18.476*
-
 **[THIS FORUM CLOSED: Q&A has moved to Github. See below.](https://github.com/billyc/matsim-wiki-test/wiki/faq-311689270)**<br/>&nbsp;&nbsp; *asked by Billy Charlton on 2018-08-27 13:14:42.317* *(1 comment)*
 
 **[JAXBException in Java 10](https://github.com/billyc/matsim-wiki-test/wiki/faq-311492645)**<br/>&nbsp;&nbsp; *asked by Aseem Awad on 2018-08-26 07:54:54.178*
